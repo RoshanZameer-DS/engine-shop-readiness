@@ -20,6 +20,7 @@ header[data-testid="stHeader"] {{ background: transparent; }}
 .hero {{ display:flex; align-items:center; justify-content:space-between; gap:2rem; flex-wrap:wrap;
   padding: 1.6rem 1.8rem; margin-bottom: 1.1rem; border:1px solid {GRID}; border-radius: 18px;
   background: radial-gradient(120% 140% at 85% 0%, #1b3a5f 0%, {SURFACE} 45%, {NAVY} 100%); }}
+.hero > div:first-child {{ flex: 1 1 20rem; min-width: 0; }}
 .hero .kicker {{ color:{AMBER}; font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; font-weight:600; }}
 .hero .h {{ color:{TEXT}; font-weight:700; margin:.35rem 0 .5rem; padding:0; font-size: clamp(1.9rem, 4.2vw, 3rem); line-height:1.05; letter-spacing:-.01em; }}
 .hero .h span {{ color:{AMBER}; }}
@@ -54,7 +55,7 @@ h2, h3 {{ letter-spacing:-.005em; }}
 .legend {{ display:flex; gap:1.2rem; flex-wrap:wrap; color:{MUTED}; font-size:.85rem; margin:.2rem 0 .6rem; }}
 .legend b {{ color:{TEXT}; font-weight:600; }}
 @media (max-width: 640px) {{
-  .hero {{ padding:1.1rem; }} .stage {{ width:120px; height:120px; margin:0 auto; }}
+  .hero {{ padding:1.1rem; justify-content:center; }} .stage {{ width:120px; height:120px; margin:0 auto; }}
   .kpi .num {{ font-size:1.9rem; }}
 }}
 </style>
